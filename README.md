@@ -1,5 +1,7 @@
 # Digit Subspace
 
+I first wrote [PCA for boat orientation](https://github.com/MateoClagg/ml-from-scratch/blob/main/notebooks/03-pose-and-lda.ipynb) and [softmax for Iris](https://github.com/MateoClagg/ml-from-scratch/blob/main/notebooks/02-classification.ipynb). This browser demo brings those two ideas together on handwritten digits.
+
 **Can half the PCA coordinates preserve classification accuracy?** On one fixed split, both 32 and 64 features gave 341 correct predictions out of 360. With only two components, the model missed 140 digits.
 
 Open [docs/index.html](docs/index.html) locally in a browser. Draw a digit or select a held-out example, then change the feature count to compare five independently trained classifiers. The page embeds the fitted parameters and performs inference offline.
